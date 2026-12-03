@@ -16,9 +16,7 @@ def main():
     sol_dir = Path(__file__).parent / "solutions" / args.n
 
     with open(sol_dir / args.input, "r", encoding="utf-8") as f:
-        subprocess.run(
-            [sys.executable, "solution.py"], cwd=sol_dir, check=True, stdin=f
-        )
+        subprocess.run([sys.executable, "sol.py"], cwd=sol_dir, check=True, stdin=f)
 
 
 if __name__ == "__main__":
