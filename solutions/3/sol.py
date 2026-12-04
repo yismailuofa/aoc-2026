@@ -45,13 +45,9 @@ def p2(lines):
             dx = by - ay
             dy = bx - ax
 
-            """
-            This subtact is counter intuitive but if you imagine the we are always starting on the top right edge
-
-            then to find the rotated bottom left corner you actually subtract since that corner is "pulled up" in grid arthimetic
-
-            and the case where the square is normal is subtracting nothing since dy is flat
-            """
+            # This subtract is counter intuitive but if you imagine the we are always starting on the top right edge
+            # then to find the rotated bottom left corner you actually subtract since that corner is "pulled up" in grid arthimetic
+            # and the case where the square is normal is subtracting nothing since dy is flat
             bottom_l = (
                 ax + dx < len(grid) and ay - dy >= 0 and grid[ax + dx][ay - dy] == "#"
             )
